@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hi+there!+Santhosh.S;Full+Stack+Developer;Python+Backend+Developer;Cloud+%26+DevOps+Enthusiast" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hi+there!+I+am+Santhosh.S;Full+Stack+Developer;Python+Backend+Developer;Cloud+%26+DevOps+Enthusiast" />
 
 ### Building applications. Solving problems. Learning continuously.
 
