@@ -22,6 +22,7 @@
 - ☁️ Exploring Cloud Computing and DevOps
 - 🤖 Interested in AI-powered applications
 - 🚀 Building real-world projects
+- 💼 Explore my portfolio: <a href="https://santhoshportfolio-pi.vercel.app">Click here</a>
 
 ## 🛠️ Tech Stack
 
