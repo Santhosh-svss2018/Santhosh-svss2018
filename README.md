@@ -61,7 +61,7 @@
 
 <div align="center">
 
-![Contribution Snake](https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg)
+![Contribution Snake](https://raw.githubusercontent.com/Santhosh-svss2018/Santhosh-svss2018/output/github-contribution-grid-snake-dark.svg)
 
 </div>
 
