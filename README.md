@@ -1,16 +1,76 @@
-## Hi there 👋
 
-<!--
-**Santhosh-svss2018/Santhosh-svss2018** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Hi+there!+I'm+YOUR_NAME;Full+Stack+Developer;Python+Backend+Developer;Cloud+%26+DevOps+Enthusiast" />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Building applications. Solving problems. Learning continuously.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/YOUR_USERNAME)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
+
+![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&color=00d9ff&style=flat-square)
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 Computer Science Engineering Student
+- 💻 Interested in Full Stack Development
+- 🐍 Learning Python Backend Development
+- ☁️ Exploring Cloud Computing and DevOps
+- 🤖 Interested in AI-powered applications
+- 🚀 Building real-world projects
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+[![My Skills](https://skillicons.dev/icons?i=python,java,html,css,js,react,fastapi,mongodb,git,github,docker,aws,vscode&perline=7)](https://skillicons.dev)
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+| Project | Description |
+|---|---|
+| DEVORA | Developer collaboration platform |
+| InternConnect AI | AI-powered internship platform |
+| EduManage | Education management platform |
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
+
+<img width="90%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🐍 Contribution Activity
+
+<div align="center">
+
+![Contribution Snake](https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💬 Thanks for visiting my profile!
+
+**Keep Building. Keep Learning. Keep Growing.**
+
+</div>
